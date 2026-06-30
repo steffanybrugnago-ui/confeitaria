@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards de Confeitaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🧁 Confeitaria Flashcards 🌟</h1>
+        <p class="progresso">Card: <span id="atual">1</span> / <span id="total">0</span></p>
+
+        <div class="flashcard-wrapper">
+            <div class="flashcard" id="card">
+                <div class="face frente">
+                    <span class="categoria">Pergunta 🧭</span>
+                    <p id="pergunta">Carregando pergunta...</p>
+                    <small>Clique para virar 🔄</small>
+                </div>
+                <div class="face verso">
+                    <span class="categoria">Resposta ✨</span>
+                    <p id="resposta">Carregando resposta...</p>
+                    <small>Clique para voltar 🔄</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="botoes">
+            <button id="btn-anterior" class="btn">⬅️ Anterior</button>
+            <button id="btn-proximo" class="btn">Próximo ➡️</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
